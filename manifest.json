@@ -18,6 +18,7 @@
         "timestamp": "2026-12-30T02:09:07Z"
       }
     ],
+    "guid": "7118135d-f9d7-40bf-b89f-25d2473bfba0",
     "name": "Satellite Sim",
     "description": "Turns your TV library into always-on satellite TV channels: genre stations, random episodes, funny station names, no ads.",
     "overview": "Virtual satellite TV for Jellyfin. Your library's genres become always-on Live TV stations that air random episodes back-to-back (never the same show twice in a row), with funny randomly generated station names. Tune in to whatever is on right now - no ads, no menus.",
