@@ -1,0 +1,27 @@
+[
+  {
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "targetAbi": "12.4.0.0",
+        "changelog": "",
+        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.0.0-jf12.4.zip",
+        "checksum": "5922f0fa18d21edef87b11845d072690e7af2356412dc956235b295cea0a7172",
+        "timestamp": "2026-12-30T02:09:07Z"
+      },
+      {
+        "version": "1.0.0.0",
+        "targetAbi": "10.11.0.0",
+        "changelog": "",
+        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.0.0-jf10.11.zip",
+        "checksum": "e2cf216aee842d86326f9cfff0e73be659936918ad090c1800268a7474da4a50",
+        "timestamp": "2026-12-30T02:09:07Z"
+      }
+    ],
+    "name": "Satellite Sim",
+    "description": "Turns your TV library into always-on satellite TV channels: genre stations, random episodes, funny station names, no ads.",
+    "overview": "Virtual satellite TV for Jellyfin. Your library's genres become always-on Live TV stations that air random episodes back-to-back (never the same show twice in a row), with funny randomly generated station names. Tune in to whatever is on right now - no ads, no menus.",
+    "owner": "teelwood",
+    "category": "Live TV"
+  }
+]
