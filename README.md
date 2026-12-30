@@ -30,7 +30,7 @@ each, and Jellyfin installs the one that matches its version.
 | `satellitesim-1.0.0.0-jf12.4.zip` | Plugin package for Jellyfin 12.x (net10.0 build, targetAbi 12.4.0.0). |
 | `satellitesim-1.0.0.0-jf10.11.zip` | Plugin package for Jellyfin 10.11.x (net9.0 build, targetAbi 10.11.0.0). |
 
-Each package is verified by Jellyfin with the SHA-256 checksum in `manifest.json`.
+Jellyfin verifies each package against the MD5 checksum in `manifest.json` before installing it.
 
 Full documentation (settings, how it works, troubleshooting): the source repository
 `teelwood/jellyfin-plugin-satellitesim` (private).

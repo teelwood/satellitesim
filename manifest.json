@@ -6,16 +6,16 @@
         "targetAbi": "12.4.0.0",
         "changelog": "",
         "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.0.0-jf12.4.zip",
-        "checksum": "5922f0fa18d21edef87b11845d072690e7af2356412dc956235b295cea0a7172",
-        "timestamp": "2026-12-30T02:09:07Z"
+        "checksum": "7a84235a0d340e22036198470df81d5b",
+        "timestamp": "2026-12-30T02:16:51Z"
       },
       {
         "version": "1.0.0.0",
         "targetAbi": "10.11.0.0",
         "changelog": "",
         "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.0.0-jf10.11.zip",
-        "checksum": "e2cf216aee842d86326f9cfff0e73be659936918ad090c1800268a7474da4a50",
-        "timestamp": "2026-12-30T02:09:07Z"
+        "checksum": "1f2b99c296ed410bee51d99679512c61",
+        "timestamp": "2026-12-30T02:16:51Z"
       }
     ],
     "guid": "7118135d-f9d7-40bf-b89f-25d2473bfba0",
