@@ -11,7 +11,7 @@ dashboard menu, no ads).
 2. Give it a name (for example `Satellite Sim`), paste this repository URL and save:
 
    ```
-   https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/manifest.json
+   https://raw.githubusercontent.com/teelwood/satellitesim/main/manifest.json
    ```
 
 3. Open the **Catalog** tab, find **Satellite Sim** and click **Install**.
