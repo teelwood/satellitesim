@@ -21,7 +21,7 @@
         "version": "1.0.1.0",
         "targetAbi": "12.4.0.0",
         "changelog": "",
-        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.1.0-jf12.4.zip",
+        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim/main/satellitesim-1.0.1.0-jf12.4.zip",
         "checksum": "2c1fdab03a9721b993a626f4a87f13c5",
         "timestamp": "2026-12-30T07:21:20Z"
       },
@@ -29,7 +29,7 @@
         "version": "1.0.1.0",
         "targetAbi": "10.11.0.0",
         "changelog": "",
-        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.1.0-jf10.11.zip",
+        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim/main/satellitesim-1.0.1.0-jf10.11.zip",
         "checksum": "93aefa1f60690be57e32249b9f630add",
         "timestamp": "2026-12-30T07:21:20Z"
       },
@@ -37,7 +37,7 @@
         "version": "1.0.0.0",
         "targetAbi": "12.4.0.0",
         "changelog": "",
-        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.0.0-jf12.4.zip",
+        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim/main/satellitesim-1.0.0.0-jf12.4.zip",
         "checksum": "7a84235a0d340e22036198470df81d5b",
         "timestamp": "2026-12-30T02:16:51Z"
       },
@@ -45,7 +45,7 @@
         "version": "1.0.0.0",
         "targetAbi": "10.11.0.0",
         "changelog": "",
-        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim-plugins/main/satellitesim-1.0.0.0-jf10.11.zip",
+        "sourceUrl": "https://raw.githubusercontent.com/teelwood/satellitesim/main/satellitesim-1.0.0.0-jf10.11.zip",
         "checksum": "1f2b99c296ed410bee51d99679512c61",
         "timestamp": "2026-12-30T02:16:51Z"
       }
