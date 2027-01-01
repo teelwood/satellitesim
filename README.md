@@ -2,7 +2,8 @@
 
 This repository is the [Jellyfin plugin repository](https://jellyfin.org/docs/general/server/plugins/)
 feed for **Satellite Sim**, a virtual satellite TV plugin (genre stations, random episode
-rotations, funny station names, no ads).
+rotations, funny station names, station cover art, a satellite-style schedule screen in the
+dashboard menu, no ads).
 
 ## Install in a minute
 
@@ -27,8 +28,8 @@ each, and Jellyfin installs the one that matches its version.
 | File | What it is |
 |---|---|
 | `manifest.json` | The Jellyfin plugin repository manifest (what you paste into Repositories). |
-| `satellitesim-1.0.1.0-jf12.4.zip` | Plugin package for Jellyfin 12.x (net10.0 build, targetAbi 12.4.0.0). |
-| `satellitesim-1.0.1.0-jf10.11.zip` | Plugin package for Jellyfin 10.11.x (net9.0 build, targetAbi 10.11.0.0). |
+| `satellitesim-1.3.0.0-jf12.4.zip` | Plugin package for Jellyfin 12.x (net10.0 build, targetAbi 12.4.0.0). |
+| `satellitesim-1.3.0.0-jf10.11.zip` | Plugin package for Jellyfin 10.11.x (net9.0 build, targetAbi 10.11.0.0). |
 
 Jellyfin verifies each package against the MD5 checksum in `manifest.json` before installing it.
 
